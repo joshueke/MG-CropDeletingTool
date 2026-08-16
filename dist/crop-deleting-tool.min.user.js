@@ -2,7 +2,7 @@
 // @name         MG Crop Deleting Tool
 // @author       Joshueke
 // @namespace    MC-CropDeletingToolMod
-// @version      0.0.51
+// @version      0.0.52
 // @description  Select tiles in your Magic Garden and clear their crops in bulk with your Shovel
 // @match        https://1227719606223765687.discordsays.com/*
 // @match        https://magiccircle.gg/r/*
@@ -1365,7 +1365,7 @@
       color: "#9aa7b4",
       cursor: "pointer"
     });
-    versionBadge.textContent = `v${"0.0.51"}`;
+    versionBadge.textContent = `v${"0.0.52"}`;
     versionBadge.title = "Click to check for updates now";
     let hasUpdate = false;
     versionBadge.onclick = () => {
@@ -1373,7 +1373,7 @@
         pageWindow.open(UPDATE_SCRIPT_URL, "_blank", "noopener,noreferrer");
         return;
       }
-      void checkForUpdates("0.0.51");
+      void checkForUpdates("0.0.52");
     };
     const githubLink = document.createElement("a");
     githubLink.href = REPO_URL;
@@ -1390,7 +1390,7 @@
     versionInfo.append(versionBadge, githubLink);
     const versionRow = createRow("Version", versionInfo, "Auto-checks for updates hourly. Click the version badge to refresh now.");
     const renderVersionStatus = (result) => {
-      const current = result?.current ?? "0.0.51";
+      const current = result?.current ?? "0.0.52";
       hasUpdate = result?.status === "update-available" || result?.status === "update-required";
       versionBadge.title = hasUpdate ? "Click to download the update" : "Click to check for updates now";
       if (!result || result.status === "checking") {
@@ -1634,7 +1634,7 @@
     } else {
       mountNow();
     }
-    startPeriodicVersionCheck("0.0.51");
+    startPeriodicVersionCheck("0.0.52");
   }
 
   // src/main.ts
