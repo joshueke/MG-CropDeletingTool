@@ -198,7 +198,7 @@ export function createPanel(toggleMode: ToggleModeControl): { panel: HTMLDivElem
 
   // --- Info ---
   const versionInfo = setStyles(document.createElement("div"), {
-    display: "flex", flexDirection: "column", alignItems: "flex-end", gap: "4px",
+    display: "flex", flexDirection: "column", alignItems: "center", gap: "4px",
   });
   const versionBadge = setStyles(document.createElement("div"), {
     fontSize: "11px", fontWeight: "700", padding: "3px 8px", borderRadius: "999px",
