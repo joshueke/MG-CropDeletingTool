@@ -296,8 +296,7 @@ export function createPanel(toggleMode: ToggleModeControl): { panel: HTMLDivElem
   btnClose.onclick = () => setVisible(false);
 
   window.addEventListener("keydown", (e) => {
-    const isCloseKey = e.key === "Escape" || (e.key === "Delete" && e.shiftKey);
-    if (!isCloseKey) return;
+    if (e.key !== "Escape") return;
     if (panel.style.display === "none") return;
     setVisible(false);
   });
