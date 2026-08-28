@@ -178,7 +178,7 @@ function refreshOwnUserSlot(): void {
 
 function installAtomHooks(): boolean {
   const hooks: Array<[string, (value: any) => void]> = [
-    ["myOptimisticInventoryItemsAtom", value => {
+    ["myPredictedInventoryItemsAtom", value => {
       if (Array.isArray(value)) { live.inventoryItems = value; live.inventoryReady = true; }
     }],
     ["myCurrentGardenTileAtom", value => { live.currentGardenTile = value; refreshOwnUserSlot(); }],

@@ -2,7 +2,7 @@
 // @name         MG Crop Deleting Tool
 // @author       Joshueke
 // @namespace    MC-CropDeletingToolMod
-// @version      0.0.6
+// @version      1.0.0
 // @description  Select tiles in your Magic Garden and clear their crops in bulk with your Shovel
 // @match        https://1227719606223765687.discordsays.com/*
 // @match        https://magiccircle.gg/r/*
